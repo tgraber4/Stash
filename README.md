@@ -5,9 +5,9 @@ run them in a click, or have an AI agent find the one you are thinking of and wr
 
 **Works with these AI agents:** Claude Code, Gemini CLI and Codex CLI
 
-![Main window](docs/images/main-window.png)
+![The main window, with recent projects on the left and buttons to open or run the selected one](docs/images/main-window.png)
 
-![Searching with AI](docs/images/ai-search.png)
+![Search with AI: Claude sorting all projects into categories in a terminal](docs/images/ai-search.webp)
 
 ## Requirements
 

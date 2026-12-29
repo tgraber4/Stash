@@ -1,6 +1,6 @@
 ; Inno Setup recipe for Stash-Setup.exe. Run it with build.ps1.
 ; Raise Version for each release. Never change AppId, which is how Windows recognises an update.
-#define Version "1.0.1"
+#define Version "1.0.0"
 ; These can be replaced on the command line, to test without touching the real app or data.
 #ifndef Name
   #define Name "Stash"

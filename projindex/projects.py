@@ -75,7 +75,7 @@ class ProjectsPage(QWidget):
         top = QHBoxLayout(bar)
         top.setContentsMargins(16, 10, 16, 10)
         top.setSpacing(8)
-        top.addWidget(label("Project Index", "appTitle", wrap=False))
+        top.addWidget(label("Stash", "appTitle", wrap=False))
         top.addStretch()
         for b in (self.ai_search, self.new, self.settings):
             top.addWidget(b)
@@ -352,7 +352,7 @@ class ProjectsPage(QWidget):
 class ProjectsWindow(AppWindow):
     def __init__(self, db_path=None):
         QApplication.setStyle("Fusion")  # draws the same in light and dark
-        super().__init__("Project Index", db_path)
+        super().__init__("Stash", db_path)
         drop_old_commands(self.db)
         self.setMinimumSize(940, 520)
         self.scanned, self.scanning, self.announce = set(), 0, False

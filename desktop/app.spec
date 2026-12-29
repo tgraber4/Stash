@@ -11,6 +11,6 @@ def program(script, name, console=False, datas=DATA):
     return exe, a.binaries, a.datas
 
 
-COLLECT(*program("project_index.py", "Project Index"),
-        *program("mcp_server.py", "Project Index MCP", console=True, datas=DATA + copy_metadata("mcp")),
-        name="Project Index", upx=False)
+COLLECT(*program("project_index.py", "Stash"),
+        *program("mcp_server.py", "Stash MCP", console=True, datas=DATA + copy_metadata("mcp")),
+        name="Stash", upx=False)

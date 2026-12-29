@@ -269,7 +269,7 @@ class Setup(QWidget):
         bar = QFrame(objectName="bar")
         top = QHBoxLayout(bar)
         top.setContentsMargins(16, 10, 16, 10)
-        top.addWidget(label("Project Index", "appTitle", wrap=False))
+        top.addWidget(label("Stash", "appTitle", wrap=False))
         top.addStretch()
         top.addWidget(self.step)
         bar.setMinimumHeight(57)
@@ -296,7 +296,7 @@ class Setup(QWidget):
         text.setFixedWidth(520)
         box = QVBoxLayout(text)
         box.setSpacing(16)
-        box.addWidget(label("Welcome to Project Index", "pageTitle"))
+        box.addWidget(label("Welcome to Stash", "pageTitle"))
         box.addWidget(label("Keep every coding project on this computer in one list, so you can find, "
                             "open and run any of them."))
         box.addWidget(label("First, choose the projects you already have. Your files are not moved or "

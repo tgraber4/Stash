@@ -1,0 +1,2 @@
+pyside6-essentials>=6.7
+mcp>=1.2,<2

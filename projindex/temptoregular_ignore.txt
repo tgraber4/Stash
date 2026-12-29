@@ -1,0 +1,39 @@
+# Files and folders listed here are NOT copied when a temp project
+# becomes a regular project.
+# name/ = folder, name = file, * = wildcard. Matches at any depth.
+# Start with / to match only the project's top level.
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+
+# JavaScript
+node_modules/
+.next/
+.nuxt/
+.svelte-kit/
+.parcel-cache/
+.turbo/
+
+# Other
+.gradle/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Lines with # in front are not ignored, so they are copied.
+# Remove the # to ignore them.
+# env/
+# build/
+# dist/
+# out/
+# target/
+# bin/
+# obj/

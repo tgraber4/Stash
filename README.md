@@ -65,7 +65,7 @@ other folders are never followed or copied.
 
 ## Data
 
-Everything is in `%LOCALAPPDATA%\ProjectIndex`, which *Settings > Open folder* opens: the index and settings
+Everything is in `%LOCALAPPDATA%\Stash`, which *Settings > Open folder* opens: the index and settings
 (`projects.db`), run instructions (`run files`) and `temptoregular_ignore.txt`. Updating the app leaves it
 alone, and uninstalling asks whether to delete it (No by default). Set `PROJECT_INDEX_DB` to use another database; its files are kept beside it.
 

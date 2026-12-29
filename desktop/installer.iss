@@ -5,7 +5,7 @@
 #ifndef Name
   #define Name "Stash"
   #define Id "6F0B7C52-3C0E-4B7E-9A53-2D1C8E5A94F1"
-  #define DataDir "{localappdata}\ProjectIndex"
+  #define DataDir "{localappdata}\Stash"
   #define AppFiles "dist\Stash\*"
   #define RemoveOldShortcuts
 #endif

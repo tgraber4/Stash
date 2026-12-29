@@ -1,6 +1,6 @@
 # Builds desktop\dist\Stash-Setup.exe, the installer to share. Needs PyInstaller and Inno Setup 6.
 # -SkipBuild reuses the last app build. -Install also installs the result for this Windows user.
-# Your data is in %LOCALAPPDATA%\ProjectIndex and is never touched by this script.
+# Your data is in %LOCALAPPDATA%\Stash and is never touched by this script.
 param([switch]$Install, [switch]$SkipBuild)
 $ErrorActionPreference = 'Stop'
 $python = Join-Path $PSScriptRoot '..\.venv\Scripts\python.exe'

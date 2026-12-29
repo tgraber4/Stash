@@ -237,7 +237,7 @@ def test_user_data_stays_beside_the_database(tmp_path, monkeypatch):
     monkeypatch.delenv("PROJECT_INDEX_DB", raising=False)
     monkeypatch.setenv("LOCALAPPDATA", str(tmp_path))
     d = Database()
-    home = tmp_path / "ProjectIndex"
+    home = tmp_path / "Stash"
     assert d.path == home / "projects.db" and d.run_dir == home / "run files"
     own = home / "temptoregular_ignore.txt"
     assert d.ignore_file() == str(own) and ".venv/" in own.read_text()

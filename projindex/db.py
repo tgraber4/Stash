@@ -80,7 +80,7 @@ def default_path() -> Path:
     if override:
         return Path(override)
     base = os.environ.get("LOCALAPPDATA") or str(Path.home())
-    return Path(base) / "ProjectIndex" / "projects.db"
+    return Path(base) / "Stash" / "projects.db"
 
 
 def norm(path) -> str:
